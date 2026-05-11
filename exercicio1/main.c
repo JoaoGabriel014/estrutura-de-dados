@@ -1,5 +1,5 @@
 #include <stdio.h>
-#include "tipos.c"
+#include "tipos.c" 
 #include "funcoes.c"
 
 int main(){

@@ -1,3 +1,4 @@
+//funçao cadastro de alunos
 void cadastrarAlunos(Aluno alunos[], int qtd){
     int i;
 
@@ -5,7 +6,7 @@ void cadastrarAlunos(Aluno alunos[], int qtd){
         printf("\nAluno %d\n",i+1);
 
         printf("Nome: ");
-        scanf(" %49[^\n]", alunos[i].nome);
+        scanf(" %[^\n]", alunos[i].nome);
 
         printf("Matricula: ");
         scanf("%d", &alunos[i].matricula);
@@ -15,7 +16,7 @@ void cadastrarAlunos(Aluno alunos[], int qtd){
 
     }
 }
-//funçao para ordenar
+//funçao para ordenar os alunos
 void ordenarPorNota(Aluno alunos[], int qtd){
     Aluno aux; 
     int i, j;
